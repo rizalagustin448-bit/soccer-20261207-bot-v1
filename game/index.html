@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Super Cup Soccer — 5v5 arcade football: 4 modes, 3 difficulties</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hud">
+    <div id="scoreboard">
+      <span id="home-name" class="team home">AZURE FC</span>
+      <span id="score" class="score">0 - 0</span>
+      <span id="away-name" class="team away">CRIMSON ROVERS</span>
+      <span id="clock" class="clock">01:30</span>
+    </div>
+    <div id="banner" class="hidden"></div>
+    <div id="hint">WASD / Arrows move &nbsp;•&nbsp; SPACE hold to shoot, release to strike &nbsp;•&nbsp; X pass &nbsp;•&nbsp; SHIFT sprint (stamina) &nbsp;•&nbsp; Mouse aim + click shoots at cursor &nbsp;•&nbsp; P pause &nbsp;•&nbsp; M mute</div>
+  </div>
+  <div id="menu" class="overlay">
+    <h1>SUPER CUP SOCCER</h1>
+    <p class="tagline">5v5 arcade football &mdash; 4 modes &bull; 3 difficulties &bull; 11 players &bull; passing, pressing, stamina &amp; power shots</p>
+    <div class="menu-row">
+      <label>Mode</label>
+      <div class="choices" id="mode-choices">
+        <button data-mode="quick" class="sel">Quick Match &mdash; 90s</button>
+        <button data-mode="cup">Cup Run &mdash; 3 rounds</button>
+        <button data-mode="penalties">Penalty Shootout &mdash; 5 kicks</button>
+        <button data-mode="practice">Practice &mdash; no clock</button>
+      </div>
+    </div>
+    <div class="menu-row">
+      <label>Difficulty</label>
+      <div class="choices" id="diff-choices">
+        <button data-diff="amateur" class="sel">Amateur</button>
+        <button data-diff="pro">Pro</button>
+        <button data-diff="legend">Legend</button>
+      </div>
+    </div>
+    <button id="play-btn" class="big">KICK OFF</button>
+    <p class="controls">Move WASD / Arrows &nbsp;•&nbsp; Hold SPACE to charge a shot, release to strike &nbsp;•&nbsp; X passes to a team-mate &nbsp;•&nbsp; SHIFT sprints (drains stamina) &nbsp;•&nbsp; Click the mouse to shoot toward the cursor &nbsp;•&nbsp; P pauses, M mutes</p>
+    <p class="rules">First to the final whistle wins. Cup Run: win all 3 rounds to lift the cup. Penalties: 5 kicks each, most goals wins.</p>
+    <p class="features">Goalkeeper dives &bull; stamina sprint &bull; charged power shots &bull; lead passes &bull; pressing AI &bull; roaring crowd &bull; goal confetti &bull; match stats</p>
+  </div>
+  <div id="endcard" class="overlay hidden">
+    <h1 id="end-title">FULL TIME</h1>
+    <p id="end-score" class="end-score">Azure FC 2 - 1 Crimson Rovers</p>
+    <div id="end-stats" class="stats"></div>
+    <button id="again-btn" class="big">PLAY AGAIN</button>
+    <button id="menu-btn" class="big ghost">MAIN MENU</button>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
